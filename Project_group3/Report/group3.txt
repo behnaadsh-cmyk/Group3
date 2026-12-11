@@ -1,0 +1,6 @@
+                                       Role  Train R²  Test R²  Train MAE  Test MAE  Train RMSE  Test RMSE
+Model                                                                                                     
+XGBRegressor (xgb_model)        Final model     0.921    0.910    635.803   665.498     871.346    927.976
+RandomForestRegressor (model2)     Compared     0.931    0.885    589.116   751.888     817.310   1052.682
+RandomForestRegressor (m)          Compared     0.921    0.882    625.531   756.306     871.342   1066.969
+LinearRegression (model)           Baseline     0.755    0.755   1110.795  1107.695    1538.862   1534.079
